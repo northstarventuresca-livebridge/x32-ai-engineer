@@ -844,10 +844,28 @@ class API(http.server.BaseHTTPRequestHandler):
         except (json.JSONDecodeError, OSError):return self.respond(400,{'error':'Invalid operation payload'})
     def log_message(self, fmt, *args): pass
 
+def aes67_interface_for_x32() -> str:
+    """Pick the local NIC used to reach the mixer unless an explicit NIC is configured."""
+    configured=os.getenv('AES67_INTERFACE_IPV4')
+    if configured:
+        return configured
+    probe=socket.socket(socket.AF_INET,socket.SOCK_DGRAM)
+    try:
+        # UDP connect only asks the OS routing table; it sends no audio or OSC packet.
+        probe.connect((X32_HOST,X32_PORT))
+        local_ip=probe.getsockname()[0]
+        if local_ip and local_ip != '0.0.0.0' and not local_ip.startswith('127.'):
+            return local_ip
+    except OSError:
+        pass
+    finally:
+        probe.close()
+    return '0.0.0.0'
+
 if __name__ == '__main__':
     monitor=X32Monitor()
     try:
-        audio_monitor=AES67Receiver()
+        audio_monitor=AES67Receiver(interface_ip=aes67_interface_for_x32())
         print('AES67 receive path active; SAP auto-discovery on interface '+audio_monitor.interface_ip,flush=True)
     except OSError as exc:
         audio_monitor=None
