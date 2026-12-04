@@ -712,7 +712,11 @@ audio_monitor = None
 class API(http.server.BaseHTTPRequestHandler):
     def origin_ok(self):
         origin = self.headers.get('Origin','')
-        if not origin: return False
+        if not origin:
+            # Same-origin browser GETs may omit Origin. The server is loopback-only,
+            # so accept only the exact local host names for this local monitor.
+            host = self.headers.get('Host','').split(':',1)[0].strip('[]').lower()
+            return host in ('127.0.0.1','localhost')
         host = urlparse(origin).hostname or ''
         if origin in (f'http://127.0.0.1:{HTTP_PORT}',f'http://localhost:{HTTP_PORT}'):
             return True
