@@ -46,3 +46,10 @@ Great Church X32 scene review (2026-12-04)
 - The X32 .scn file does not define Dante AES67 transmit-flow/channel numbering. A current Dante Controller preset/export is needed to associate discovered AES67 stream channels with Card Out channels. Do not change the live routing until that mapping is verified.
 
 This confirms why the channel map needs to be derived from both the X32 scene and the active Dante AES67 transmit configuration. No user-specific channel names or scene contents are included in this public prototype.
+Dante Controller preset review (2026-12-04)
+- The supplied preset identifies the X32 expansion card as a 32-channel X-DANTE transmitter at 48 kHz / 24-bit.
+- Its saved RTP interop_mode is "none". AES67 is therefore not enabled in this saved preset, and it contains no captured AES67 flow/channel-base mapping.
+- The preset does preserve existing Dante subscriptions and transmitter labels, but those labels do not prove which AES67 stream channel carries each Card Out signal.
+- The separate X32 console backup confirms Card Out is still patched to User Out 1–32. Existing X32 card-output routing must be mapped before assigning AES67 stream channels to named mixer channels.
+
+No X32 or Dante settings were changed. AES67 receiver integration remains experimental and needs an authorized, controlled hardware check after the saved AES67 mode and flow map are confirmed.
