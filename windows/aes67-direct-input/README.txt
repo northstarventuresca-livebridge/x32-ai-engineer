@@ -38,3 +38,11 @@ Both require the existing X-Bridge-Key header. The bridge stays bound to
 
 This prototype receives audio only. It does not change console routing, EQ,
 gain, clock settings, or send audio to the Dante network.
+
+Great Church X32 scene review (2026-12-04)
+- The supplied X32 scene routes Card Out 1–32 from User Out 1–32.
+- User Out includes direct local inputs, AUX/output taps, one disabled slot, and duplicate sources. Therefore AES67 stream channel number cannot safely be assumed to equal the same-numbered X32 input channel.
+- Several named X32 inputs are sourced from Dante Card In channels, but those Card In sources are not included in the scene's current User Out 1–32 assignments. The existing scene therefore does not expose every mixer input to the computer through the Dante transmit card.
+- The X32 .scn file does not define Dante AES67 transmit-flow/channel numbering. A current Dante Controller preset/export is needed to associate discovered AES67 stream channels with Card Out channels. Do not change the live routing until that mapping is verified.
+
+This confirms why the channel map needs to be derived from both the X32 scene and the active Dante AES67 transmit configuration. No user-specific channel names or scene contents are included in this public prototype.
