@@ -1,0 +1,494 @@
+{
+  "source": "x32 full backup.scn",
+  "cardOutputs": "CARD UOUT1-8 UOUT9-16 UOUT17-24 UOUT25-32",
+  "userOutSources": {
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 4,
+    "5": 17,
+    "6": 6,
+    "7": 20,
+    "8": 10,
+    "9": 9,
+    "10": 8,
+    "11": 11,
+    "12": 12,
+    "13": 13,
+    "14": null,
+    "15": 15,
+    "16": null,
+    "17": null,
+    "18": 18,
+    "19": 24,
+    "20": null,
+    "21": 21,
+    "22": 22,
+    "23": 1,
+    "24": 7,
+    "25": 25,
+    "26": 26,
+    "27": 27,
+    "28": 28,
+    "29": 29,
+    "30": 30,
+    "31": 31,
+    "32": 32
+  },
+  "mixerChannelToAes67Tx": {
+    "1": [
+      6
+    ],
+    "2": [
+      3
+    ],
+    "3": [
+      7
+    ],
+    "4": [
+      9
+    ],
+    "5": [
+      22
+    ],
+    "6": [
+      24
+    ],
+    "7": [],
+    "8": [],
+    "9": [],
+    "10": [],
+    "11": [],
+    "12": [],
+    "13": [
+      1,
+      23
+    ],
+    "14": [
+      2
+    ],
+    "15": [
+      4
+    ],
+    "16": [
+      18
+    ],
+    "17": [
+      27
+    ],
+    "18": [
+      32
+    ],
+    "19": [
+      13
+    ],
+    "20": [
+      12
+    ],
+    "21": [
+      11
+    ],
+    "22": [
+      30
+    ],
+    "23": [
+      28
+    ],
+    "24": [
+      32
+    ],
+    "25": [
+      29
+    ],
+    "26": [],
+    "27": [],
+    "28": [
+      15
+    ],
+    "29": [
+      8
+    ],
+    "30": [
+      21
+    ],
+    "31": [
+      10
+    ],
+    "32": [
+      25
+    ]
+  },
+  "mixerChannelLabels": {
+    "1": {
+      "name": "Jael",
+      "physicalInput": 6
+    },
+    "2": {
+      "name": "Tawnya",
+      "physicalInput": 3
+    },
+    "3": {
+      "name": "Navia",
+      "physicalInput": 20
+    },
+    "4": {
+      "name": "Taeryn",
+      "physicalInput": 9
+    },
+    "5": {
+      "name": "Kalin",
+      "physicalInput": 22
+    },
+    "6": {
+      "name": "Fortune",
+      "physicalInput": 7
+    },
+    "7": {
+      "name": "Drum mic",
+      "physicalInput": 5
+    },
+    "8": {
+      "name": "CH 08",
+      "physicalInput": null
+    },
+    "9": {
+      "name": "CH 09",
+      "physicalInput": null
+    },
+    "10": {
+      "name": "CH 10",
+      "physicalInput": null
+    },
+    "11": {
+      "name": "CH 11",
+      "physicalInput": null
+    },
+    "12": {
+      "name": "CH 12",
+      "physicalInput": null
+    },
+    "13": {
+      "name": "P. Jaybic",
+      "physicalInput": 1
+    },
+    "14": {
+      "name": "P. Carmen",
+      "physicalInput": 2
+    },
+    "15": {
+      "name": "P. Ryan",
+      "physicalInput": 4
+    },
+    "16": {
+      "name": "P. Don",
+      "physicalInput": 18
+    },
+    "17": {
+      "name": "Kick",
+      "physicalInput": 27
+    },
+    "18": {
+      "name": "CH 18",
+      "physicalInput": 32
+    },
+    "19": {
+      "name": "Snare",
+      "physicalInput": 13
+    },
+    "20": {
+      "name": "Floor Tom",
+      "physicalInput": 12
+    },
+    "21": {
+      "name": "Tom 2",
+      "physicalInput": 11
+    },
+    "22": {
+      "name": "Tom 3",
+      "physicalInput": 30
+    },
+    "23": {
+      "name": "Tom 4",
+      "physicalInput": 28
+    },
+    "24": {
+      "name": "Overhead L",
+      "physicalInput": 32
+    },
+    "25": {
+      "name": "Overhead R",
+      "physicalInput": 29
+    },
+    "26": {
+      "name": "mac",
+      "physicalInput": 37
+    },
+    "27": {
+      "name": "P. C.",
+      "physicalInput": 38
+    },
+    "28": {
+      "name": "Backup Keys",
+      "physicalInput": 15
+    },
+    "29": {
+      "name": "EGuitar",
+      "physicalInput": 10
+    },
+    "30": {
+      "name": "Acoustic",
+      "physicalInput": 21
+    },
+    "31": {
+      "name": "Keys",
+      "physicalInput": 8
+    },
+    "32": {
+      "name": "Bass",
+      "physicalInput": 25
+    }
+  },
+  "mixerChannelRoutes": [
+    {
+      "mixerChannel": 1,
+      "name": "Jael",
+      "physicalInput": 6,
+      "aes67TxChannels": [
+        6
+      ]
+    },
+    {
+      "mixerChannel": 2,
+      "name": "Tawnya",
+      "physicalInput": 3,
+      "aes67TxChannels": [
+        3
+      ]
+    },
+    {
+      "mixerChannel": 3,
+      "name": "Navia",
+      "physicalInput": 20,
+      "aes67TxChannels": [
+        7
+      ]
+    },
+    {
+      "mixerChannel": 4,
+      "name": "Taeryn",
+      "physicalInput": 9,
+      "aes67TxChannels": [
+        9
+      ]
+    },
+    {
+      "mixerChannel": 5,
+      "name": "Kalin",
+      "physicalInput": 22,
+      "aes67TxChannels": [
+        22
+      ]
+    },
+    {
+      "mixerChannel": 6,
+      "name": "Fortune",
+      "physicalInput": 7,
+      "aes67TxChannels": [
+        24
+      ]
+    },
+    {
+      "mixerChannel": 7,
+      "name": "Drum mic",
+      "physicalInput": 5,
+      "aes67TxChannels": []
+    },
+    {
+      "mixerChannel": 8,
+      "name": "CH 08",
+      "physicalInput": null,
+      "aes67TxChannels": []
+    },
+    {
+      "mixerChannel": 9,
+      "name": "CH 09",
+      "physicalInput": null,
+      "aes67TxChannels": []
+    },
+    {
+      "mixerChannel": 10,
+      "name": "CH 10",
+      "physicalInput": null,
+      "aes67TxChannels": []
+    },
+    {
+      "mixerChannel": 11,
+      "name": "CH 11",
+      "physicalInput": null,
+      "aes67TxChannels": []
+    },
+    {
+      "mixerChannel": 12,
+      "name": "CH 12",
+      "physicalInput": null,
+      "aes67TxChannels": []
+    },
+    {
+      "mixerChannel": 13,
+      "name": "P. Jaybic",
+      "physicalInput": 1,
+      "aes67TxChannels": [
+        1,
+        23
+      ]
+    },
+    {
+      "mixerChannel": 14,
+      "name": "P. Carmen",
+      "physicalInput": 2,
+      "aes67TxChannels": [
+        2
+      ]
+    },
+    {
+      "mixerChannel": 15,
+      "name": "P. Ryan",
+      "physicalInput": 4,
+      "aes67TxChannels": [
+        4
+      ]
+    },
+    {
+      "mixerChannel": 16,
+      "name": "P. Don",
+      "physicalInput": 18,
+      "aes67TxChannels": [
+        18
+      ]
+    },
+    {
+      "mixerChannel": 17,
+      "name": "Kick",
+      "physicalInput": 27,
+      "aes67TxChannels": [
+        27
+      ]
+    },
+    {
+      "mixerChannel": 18,
+      "name": "CH 18",
+      "physicalInput": 32,
+      "aes67TxChannels": [
+        32
+      ]
+    },
+    {
+      "mixerChannel": 19,
+      "name": "Snare",
+      "physicalInput": 13,
+      "aes67TxChannels": [
+        13
+      ]
+    },
+    {
+      "mixerChannel": 20,
+      "name": "Floor Tom",
+      "physicalInput": 12,
+      "aes67TxChannels": [
+        12
+      ]
+    },
+    {
+      "mixerChannel": 21,
+      "name": "Tom 2",
+      "physicalInput": 11,
+      "aes67TxChannels": [
+        11
+      ]
+    },
+    {
+      "mixerChannel": 22,
+      "name": "Tom 3",
+      "physicalInput": 30,
+      "aes67TxChannels": [
+        30
+      ]
+    },
+    {
+      "mixerChannel": 23,
+      "name": "Tom 4",
+      "physicalInput": 28,
+      "aes67TxChannels": [
+        28
+      ]
+    },
+    {
+      "mixerChannel": 24,
+      "name": "Overhead L",
+      "physicalInput": 32,
+      "aes67TxChannels": [
+        32
+      ]
+    },
+    {
+      "mixerChannel": 25,
+      "name": "Overhead R",
+      "physicalInput": 29,
+      "aes67TxChannels": [
+        29
+      ]
+    },
+    {
+      "mixerChannel": 26,
+      "name": "mac",
+      "physicalInput": 37,
+      "aes67TxChannels": []
+    },
+    {
+      "mixerChannel": 27,
+      "name": "P. C.",
+      "physicalInput": 38,
+      "aes67TxChannels": []
+    },
+    {
+      "mixerChannel": 28,
+      "name": "Backup Keys",
+      "physicalInput": 15,
+      "aes67TxChannels": [
+        15
+      ]
+    },
+    {
+      "mixerChannel": 29,
+      "name": "EGuitar",
+      "physicalInput": 10,
+      "aes67TxChannels": [
+        8
+      ]
+    },
+    {
+      "mixerChannel": 30,
+      "name": "Acoustic",
+      "physicalInput": 21,
+      "aes67TxChannels": [
+        21
+      ]
+    },
+    {
+      "mixerChannel": 31,
+      "name": "Keys",
+      "physicalInput": 8,
+      "aes67TxChannels": [
+        10
+      ]
+    },
+    {
+      "mixerChannel": 32,
+      "name": "Bass",
+      "physicalInput": 25,
+      "aes67TxChannels": [
+        25
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "x32-ai-engineer-v17",
+  "account_id": "ffdf8b06a30241f29b4d2e41fac9e512",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-06",
+  "workers_dev": true,
+  "kv_namespaces": [{"binding":"DATA","id":"24da9d84981146028e7ccbaf6e001945"}],
+  "d1_databases": [{"binding":"HISTORY","database_name":"x32-eq-history-v17","database_id":"0e562265-48a7-43f7-a2f5-7c7298945627"}],
+  "r2_buckets": [{"binding":"AUDIO","bucket_name":"x32-eq-audio-v17"}],
+  "observability": {"enabled":true,"traces":{"enabled":true,"head_sampling_rate":0.1}}
+}
